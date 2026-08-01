@@ -1,0 +1,4 @@
+{
+  "summary": "Clean Fastify + TypeScript backend entrypoint demonstrating RAG search, semantic cache lookup, and sub-50ms live camera frame streaming routes.",
+  "updatedAt": "2026-08-01T14:34:36.971682Z"
+}
